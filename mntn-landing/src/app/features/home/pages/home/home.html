@@ -1,0 +1,9 @@
+<!-- Hero -->
+<app-hero></app-hero>
+
+<!-- Feature Sections -->
+<main id="features" class="home-features">
+  @for (section of featureSections; track section.number) {
+    <app-feature-section [data]="section"></app-feature-section>
+  }
+</main>

@@ -1,0 +1,29 @@
+<section class="feature" [class.feature--reversed]="data.imagePosition === 'left'">
+  <div class="feature__inner container">
+    <!-- Text Column -->
+    <div class="feature__text">
+      <span class="feature__number" aria-hidden="true">{{ data.number }}</span>
+      <span class="section-label">{{ data.label }}</span>
+      <h2 class="feature__title">{{ data.title }}</h2>
+      <p class="feature__description">{{ data.description }}</p>
+      <a href="#" class="btn-text">
+        read more
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12"/>
+          <polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Image Column -->
+    <div class="feature__image-wrap">
+      <img
+        [src]="data.imageUrl"
+        [alt]="data.imageAlt"
+        class="feature__image"
+        loading="lazy"
+      />
+    </div>
+  </div>
+</section>
